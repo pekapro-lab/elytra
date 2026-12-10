@@ -4,7 +4,9 @@ Disparo vertical en un jardín nocturno. Microcosmos es la serie; Elytra, el esc
 
 ## Jugar
 
-Abre [microcosmos.html](microcosmos.html) en el navegador. No hace falta instalar nada.
+**Versión publicada:** [https://pekapro-lab.github.io/elytra/](https://pekapro-lab.github.io/elytra/)
+
+Para desarrollo local, abre `microcosmos.html` en el navegador o usa `npm run dev`. No hace falta instalar nada para la versión publicada.
 
 ## Desarrollo
 
